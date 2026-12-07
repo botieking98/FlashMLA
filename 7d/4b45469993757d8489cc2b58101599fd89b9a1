@@ -1,0 +1,34 @@
+csrc/ascend_kernels/arch2201/vector.asc
+  h_5ea89d44ac1918 1-113
+csrc/ascend_kernels/arch2201/gather_blockmajor.h
+  h_5ea89d44ac1918 1-165
+csrc/ascend_kernels/arch2201/prefill_fused.asc
+  h_5ea89d44ac1918 1-504
+csrc/api/common.h
+  h_5ea89d44ac1918 186
+csrc/ascend_kernels/arch2201/matmul.asc
+  h_5ea89d44ac1918 1-63
+setup.py
+  h_5ea89d44ac1918 254-260,280,282
+csrc/ascend_kernels/arch2201/vector_ops.h
+  h_5ea89d44ac1918 1-636
+csrc/api/sparse_attention_2201.cpp
+  h_5ea89d44ac1918 1-269
+csrc/ascend_kernels/arch2201/qk_pv_pres64_bm.h
+  h_5ea89d44ac1918 1-380
+csrc/ascend_kernels/arch2201/qk_product.h
+  h_5ea89d44ac1918 1-132
+csrc/ascend_kernels/arch2201/kernel.h
+  h_5ea89d44ac1918 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d4b45469993757d8489cc2b58101599fd89b9a1",
+  "prompts": {},
+  "humans": {
+    "h_5ea89d44ac1918": {
+      "author": "botieking98 <gepin.zs@antgroup.com>"
+    }
+  }
+}
